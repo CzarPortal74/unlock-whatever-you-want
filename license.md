@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/DBBeTpBy4mshjhI1M">
+  <a href="https://share.google/2M57lBYXQJ7wVayhC">
     <img src="https://img.shields.io/badge/DOWNLOAD-3F51B5?style=for_the_badge&logo=github&labelColor=1A1A1A&color=3F51B5" alt="Download" />
   </a>
 </div>
@@ -268,7 +268,7 @@ Yes, the package includes specific fixes for Respondus and Safe Exam Browser.
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/DBBeTpBy4mshjhI1M">
+  <a href="https://share.google/2M57lBYXQJ7wVayhC">
     <img src="https://img.shields.io/badge/TRY_NOW-3F51B5?style=for_the_badge&logo=github&labelColor=1A1A1A&color=3F51B5" alt="Download" />
   </a>
 </div>
